@@ -5,18 +5,18 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Merey Nurkaliyev — Crypto AML, investigations and compliance controls</title>
 <meta name="description" content="Crypto AML and investigations lead. I turn regulatory rules into controls that run every day and leave a trail an examiner can follow.">
-<meta property="og:title" content="Merey Nurkaliyev — If a control can’t show its evidence, it didn’t run.">
+<meta property="og:title" content="Merey Nurkaliyev — Follow the funds, document the case.">
 <meta property="og:description" content="Crypto AML · Investigations · Compliance controls. Projects, writing and contact.">
 <meta property="og:image" content="https://niphridium.github.io/og.png">
 <meta property="og:type" content="website">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%2315191C'/%3E%3Ccircle cx='16' cy='16' r='7' fill='%233FB58A'/%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23141519'/%3E%3Ccircle cx='16' cy='16' r='7' fill='%23fdea02'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,300;12..96,500;12..96,700&family=IBM+Plex+Sans:wght@300;400;500&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Michroma&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
 <style>
-:root{--bg:#15191C;--bg2:#101417;--surface:#1E2428;--ink:#E8ECEA;--muted:#98A39F;--line:rgba(232,236,234,.16);--line2:rgba(232,236,234,.08);--accent:#3FB58A;--clean:#6CC79C;--review:#E8B864;--alert:#F28B73;
---display:"Bricolage Grotesque","Avenir Next",sans-serif;--body:"IBM Plex Sans",system-ui,sans-serif;--mono:"IBM Plex Mono",ui-monospace,monospace;--pad:clamp(16px,3.2vw,40px)}
+:root{--bg:#141519;--bg2:#0f1014;--surface:#202128;--ink:#FFFFFF;--muted:#9a9ca6;--line:rgba(201,203,211,.18);--line2:rgba(201,203,211,.09);--accent:#fdea02;--clean:#2fd6c0;--review:#b58cff;--alert:#F28B73;
+--display:"Michroma","Arial Black",sans-serif;--body:"Inter",system-ui,sans-serif;--mono:"JetBrains Mono",ui-monospace,monospace;--pad:clamp(16px,3.2vw,40px)}
 *{box-sizing:border-box;margin:0}html{scroll-behavior:smooth;scroll-padding-top:70px;background:var(--bg2)}
 body{background:var(--bg2);color:var(--ink);font:300 17px/1.6 var(--body);-webkit-font-smoothing:antialiased;overflow-x:hidden}
 a{color:inherit;text-decoration:none}ul{list-style:none;padding:0}
@@ -28,17 +28,17 @@ a{color:inherit;text-decoration:none}ul{list-style:none;padding:0}
 .brand i{width:8px;height:8px;border-radius:50%;background:var(--accent);box-shadow:0 0 12px var(--accent)}
 .top .r{justify-self:end}.top .r a{border:1px solid var(--accent);color:var(--accent);padding:8px 14px;border-radius:999px;transition:.2s}.top .r a:hover{background:var(--accent);color:var(--bg)}
 .stage{position:relative;padding:var(--pad)}
-.frame{position:relative;border:1px solid var(--line);border-radius:6px;overflow:hidden;background:linear-gradient(180deg,#14191c,#0f1315);min-height:min(86vh,760px);display:flex;flex-direction:column;justify-content:space-between;padding:clamp(18px,3vw,40px)}
+.frame{position:relative;border:1px solid var(--line);border-radius:6px;overflow:hidden;background:linear-gradient(180deg,#16171c,#101115);min-height:min(86vh,760px);display:flex;flex-direction:column;justify-content:space-between;padding:clamp(18px,3vw,40px)}
 #wave{position:absolute;inset:0;width:100%;height:100%;z-index:0}
 .frame>*:not(canvas){position:relative;z-index:1}
 .f-top,.f-bot{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 .hero-mid{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);gap:clamp(24px,5vw,72px);align-items:end;padding:clamp(40px,9vh,110px) 0 24px}
-h1{font:300 clamp(40px,6.6vw,98px)/.98 var(--display);letter-spacing:-.035em}
-h1 em{font-style:normal;color:var(--accent);font-weight:500}
+h1{font:400 clamp(24px,3.7vw,54px)/1.14 var(--display);letter-spacing:.01em;text-transform:uppercase}
+h1 em{font-style:normal;color:var(--accent);font-weight:400}
 .lede{color:var(--muted);max-width:54ch;font-size:18px;margin-top:26px}.lede strong{color:var(--ink);font-weight:500}
 .btns{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
-.btn{font:500 12px var(--mono);letter-spacing:.14em;text-transform:uppercase;padding:14px 22px;border-radius:999px;border:1px solid var(--accent);background:var(--accent);color:#0c1411;transition:.2s}
-.btn.ghost{background:transparent;color:var(--accent)}.btn:hover{transform:translateY(-1px);box-shadow:0 8px 28px rgba(63,181,138,.25)}
+.btn{font:500 12px var(--mono);letter-spacing:.14em;text-transform:uppercase;padding:14px 22px;border-radius:999px;border:1px solid var(--accent);background:var(--accent);color:#141519;transition:.2s}
+.btn.ghost{background:transparent;color:var(--accent)}.btn:hover{transform:translateY(-1px);box-shadow:0 8px 28px rgba(253,234,2,.25)}
 .specs{display:grid;gap:0;border-left:1px solid var(--line)}
 .spec{padding:14px 0 14px 22px;border-bottom:1px solid var(--line2)}.spec:last-child{border-bottom:0}
 .spec .big{font:300 clamp(38px,5vw,68px)/1 var(--body);letter-spacing:-.03em;color:var(--ink)}
@@ -47,11 +47,11 @@ h1 em{font-style:normal;color:var(--accent);font-weight:500}
 .dot{display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--clean);margin-right:9px;box-shadow:0 0 10px var(--clean)}
 section{padding:clamp(64px,10vw,130px) var(--pad) 0;max-width:1320px;margin:0 auto}
 .head{display:flex;justify-content:space-between;align-items:baseline;gap:16px;flex-wrap:wrap;margin-bottom:36px;border-bottom:1px solid var(--line);padding-bottom:16px}
-h2{font:300 clamp(30px,4.4vw,58px)/1.05 var(--display);letter-spacing:-.03em}
-h3{font:500 clamp(19px,2vw,25px)/1.2 var(--display);letter-spacing:-.015em}
+h2{font:400 clamp(19px,2.5vw,32px)/1.16 var(--display);letter-spacing:.02em;text-transform:uppercase}
+h3{font:600 clamp(19px,2vw,24px)/1.2 var(--body);letter-spacing:-.015em}
 .grid3{display:grid;grid-template-columns:repeat(3,1fr);border:1px solid var(--line)}
 .cell{padding:26px;border-right:1px solid var(--line);display:flex;flex-direction:column;gap:14px;min-height:300px;transition:background .25s}
-.cell:last-child{border-right:0}.cell:hover{background:rgba(63,181,138,.05)}
+.cell:last-child{border-right:0}.cell:hover{background:rgba(253,234,2,.05)}
 .cell .no{font:300 54px/1 var(--body);color:var(--accent);letter-spacing:-.03em}
 .cell p{color:var(--muted);font-size:15.5px}
 .tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:auto}.tags li{font:500 10.5px var(--mono);letter-spacing:.1em;text-transform:uppercase;border:1px solid var(--line);padding:5px 9px;border-radius:99px;color:var(--muted)}
@@ -62,14 +62,14 @@ h3{font:500 clamp(19px,2vw,25px)/1.2 var(--display);letter-spacing:-.015em}
 .earlier{color:var(--muted);margin-top:26px;max-width:72ch;font-size:15px}
 .pgrid{display:grid;grid-template-columns:repeat(6,1fr);border:1px solid var(--line)}
 .p{padding:26px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);display:flex;flex-direction:column;gap:12px;grid-column:span 2;transition:background .25s}
-.p:hover{background:rgba(63,181,138,.05)}.p.big{grid-column:span 4}
+.p:hover{background:rgba(253,234,2,.05)}.p.big{grid-column:span 4}
 .p p{color:var(--muted);font-size:15px}.go{margin-top:auto;font:500 11.5px var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--accent)}
 .post{display:flex;justify-content:space-between;gap:24px;padding:22px 0;border-bottom:1px solid var(--line2);transition:padding .25s}.post:hover{padding-left:12px}
 .post p{color:var(--muted);font-size:15px;max-width:70ch;margin-top:4px}.post>span{font:500 11px var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--muted);white-space:nowrap}
-.new{font:500 10px var(--mono);letter-spacing:.14em;background:var(--accent);color:#0c1411;padding:3px 7px;border-radius:99px;margin-left:10px;vertical-align:middle}
+.new{font:500 10px var(--mono);letter-spacing:.14em;background:var(--accent);color:#141519;padding:3px 7px;border-radius:99px;margin-left:10px;vertical-align:middle}
 .creds{display:grid;grid-template-columns:repeat(3,1fr);border:1px solid var(--line)}.cred{padding:26px;border-right:1px solid var(--line)}.cred:last-child{border-right:0}
 .cred h3{margin-bottom:14px;color:var(--accent);font:500 11.5px var(--mono);letter-spacing:.14em;text-transform:uppercase}.cred li{padding:8px 0;border-bottom:1px solid var(--line2);font-size:15.5px}.cred small{display:block;color:var(--muted);font-size:13px}
-.contact{margin-top:clamp(64px,10vw,130px);border:1px solid var(--line);display:grid;grid-template-columns:1.1fr .9fr;gap:30px;padding:clamp(24px,4vw,54px);background:linear-gradient(135deg,rgba(63,181,138,.07),transparent 60%)}
+.contact{margin-top:clamp(64px,10vw,130px);border:1px solid var(--line);display:grid;grid-template-columns:1.1fr .9fr;gap:30px;padding:clamp(24px,4vw,54px);background:linear-gradient(135deg,rgba(253,234,2,.07),transparent 60%)}
 .contact h2{margin-bottom:12px}.contact>div>p{color:var(--muted);max-width:44ch}
 .link-row{display:flex;justify-content:space-between;gap:12px;padding:16px 0;border-bottom:1px solid var(--line);font-size:15.5px}
 .copy{font:500 11px var(--mono);letter-spacing:.12em;text-transform:uppercase;background:none;border:1px solid var(--line);color:var(--ink);padding:4px 10px;border-radius:99px;cursor:pointer}
@@ -99,7 +99,7 @@ footer{max-width:1320px;margin:0 auto;padding:44px var(--pad) 36px;display:flex;
    <div class="btns"><a class="btn" href="https://www.linkedin.com/in/merey-nurkaliyev/" target="_blank" rel="noopener">LinkedIn</a><a class="btn ghost" href="#contact">Get in touch</a></div>
   </div>
   <div class="specs" aria-label="Key numbers">
-   <div class="spec"><p class="big">4<sup>+</sup></p><p>years in crypto: Binance, Telegram Wallet, Asterium</p></div>
+   <div class="spec"><p class="big">4<sup>+</sup></p><p>years in crypto: Binance, Telegram Wallet, a licensed VASP</p></div>
    <div class="spec"><p class="big">3</p><p>virtual-asset regimes compared: VARA, SFC, AIFC</p></div>
    <div class="spec"><p class="big">CDD</p><p>and EDD: KYC review experience at Wallet</p></div>
    <div class="spec"><p class="big">KYT</p><p>review standards, escalations and documented risk decisions</p></div>
@@ -174,7 +174,7 @@ document.documentElement.classList.add('js');
   for(var j=0;j<rows;j++){var y0=base+j*gap*.9-rows*gap*.15,k=j/rows;
    for(var i=0;i<cols;i++){var x=i*gap,w=Math.sin(i*.17+t*.9+j*.21)*Math.cos(j*.23-t*.6)+Math.sin(i*.07-t*.5)*.8;
     var y=y0+w*gap*(1.2+k*2.2),a=.16+.6*Math.max(0,Math.sin(i*.17+t*.9+j*.21))*(1-k*.35);
-    cx.fillStyle='rgba(108,199,156,'+a.toFixed(3)+')';cx.fillRect(x,y,1.6*D,1.6*D)}}}
+    cx.fillStyle='rgba(232,200,10,'+a.toFixed(3)+')';cx.fillRect(x,y,1.6*D,1.6*D)}}}
  function loop(){if(vis){t+=.012;draw()}requestAnimationFrame(loop)}
  size();draw();addEventListener('resize',function(){size();draw()});
  new IntersectionObserver(function(e){vis=e[0].isIntersecting}).observe(cv);
